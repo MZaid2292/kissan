@@ -165,3 +165,17 @@ For support or questions, please open an issue in the repository.
 ---
 
 **FarmDirect** - Connecting farmers and buyers for a better tomorrow! 🌱
+
+
+
+<img width="959" height="409" alt="image" src="https://github.com/user-attachments/assets/7da9d59b-0454-4329-b5b1-756454baf4fa" />
+<img width="959" height="407" alt="image" src="https://github.com/user-attachments/assets/44d91265-776e-4f4d-8ba9-eac5371401ff" />
+<img width="959" height="416" alt="image" src="https://github.com/user-attachments/assets/f427bd99-3601-460b-a1a2-9ba72537dd59" />
+<img width="958" height="422" alt="image" src="https://github.com/user-attachments/assets/f82ff307-dea0-49e9-8abd-b2aaa5c40768" />
+<img width="959" height="410" alt="image" src="https://github.com/user-attachments/assets/d40b51c4-8e4e-4a7e-a9be-a4481d459356" />
+
+
+
+
+
+
